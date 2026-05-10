@@ -59,3 +59,7 @@ Questions about this policy or data handling can be directed to:
 
 **Elite Media Team**
 Email: privacy@elitemediateam.com
+
+---
+
+See also: [Terms of Service](/emt-reporting-privacy/terms/)
